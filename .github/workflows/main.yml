@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - main
+      # - main
       # Pull requests to a release branch restore the caches of the release branch, whose dependencies
       # usually differ from those of main.
       - 'release/*'
